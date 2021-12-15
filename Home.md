@@ -12,6 +12,9 @@ Metacello new
 ```
 When loading warnings pop up, click on Proceed or Load.
 
+Alternatively, there is a build script that downloads Pharo and loads the project.
+It should work in MacOS, linux and Windows (with MINGW64).
+To use it, clone this repository, create a directory and execute `<this_repo>/scripts/build.sh`, 
 
 ## Entry Points
 
