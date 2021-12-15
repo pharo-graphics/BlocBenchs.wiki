@@ -7,7 +7,7 @@ Load the baseline in Pharo 10 with:
 ```smalltalk
 Metacello new
 	baseline: 'BlocBenchs';
-	repository: 'github://pharo-graphics/BlocBenchs';
+	repository: 'github://pharo-graphics/BlocBenchs/src';
 	load.
 ```
 When loading warnings pop up, click on Proceed or Load.
