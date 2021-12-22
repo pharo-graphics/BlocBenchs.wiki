@@ -2,7 +2,9 @@ Welcome to the BlocBenchs wiki!
 
 ## Install
 
-Load the baseline in Pharo 10 with:
+1. Download Pharo 10
+
+2. Load the baseline with:
 
 ```smalltalk
 Metacello new
@@ -12,11 +14,14 @@ Metacello new
 ```
 When loading warnings pop up, click on Proceed or Load.
 
-Alternatively, there is a build script that downloads Pharo and loads the project.
+3. After load finished, open Iceberg and revert any change in "Bloc" and "pharo-beacon" projects (didn't invest time yet in achieving a clean install).
+
+
+**Alternative:** There is a build script that downloads Pharo and loads the project.
 It should work in MacOS, linux and Windows (with MINGW64).
 To use it, clone this repository, create a directory and execute `<this_repo>/scripts/build.sh`, 
 
-## Entry Points
+## Executable Entry-Points
 
 - Check class comment of `PCBlocBenchmarker`
 - Evaluate `BlCanvasBenchmarkRunner class>>#exampleInspect`
