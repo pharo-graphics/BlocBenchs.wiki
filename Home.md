@@ -17,9 +17,15 @@ When loading warnings pop up, click on Proceed or Load.
 3. After load finished, open Iceberg and revert any change in "Bloc" and "pharo-beacon" projects (didn't invest time yet in achieving a clean install).
 
 
-**Alternative:** There is a build script that downloads Pharo and loads the project.
-It should work in MacOS, linux and Windows (with MINGW64).
-To use it, clone this repository, create a directory and execute `<this_repo>/scripts/build.sh`, 
+## Alternative Install
+
+We have a build script that downloads Pharo and loads the project.
+It's prepared to work on MacOS, Linux and Windows (with MINGW64).
+
+To use it:
+1. Clone this repository (this will be the `<repo_path>`)
+2. Create anywhere in your system a directory where the image will be build, and open a terminal there.
+3. Execute `<repo_path>/scripts/build.sh`
 
 ## Executable Entry-Points
 
