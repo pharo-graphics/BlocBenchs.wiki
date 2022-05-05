@@ -7,14 +7,16 @@ Welcome to the BlocBenchs wiki!
 2. Load the baseline with:
 
 ```smalltalk
-[	Metacello new
-		baseline: 'BlocBenchs';
-		repository: 'github://pharo-graphics/BlocBenchs:dev-1.0/src';
-		onConflictUseIncoming;
-		ignoreImage;
-		load.
-]	on: MCMergeOrLoadWarning
-	do: [ :warning | warning load ]
+EpMonitor disableDuring: [
+  Author useAuthor: 'Load' during: [
+    [	Metacello new
+        baseline: 'BlocBenchs';
+        repository: 'github://pharo-graphics/BlocBenchs:dev-1.0/src';
+        onConflictUseIncoming;
+        ignoreImage;
+        load.
+    ]	on: MCMergeOrLoadWarning
+      do: [ :warning | warning load ] ] ]
 ```
 
 
@@ -27,7 +29,6 @@ To use it:
 1. Clone this repository (this will be the `<repo_path>`)
 2. Create anywhere in your system a directory where the image will be build, and open a terminal there.
 3. Execute `<repo_path>/scripts/build.sh`
-4. Open image, open Iceberg, and revert any change in "pharo-beacon" project.
 
 
 ## Executable Entry-Points
