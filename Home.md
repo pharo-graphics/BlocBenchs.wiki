@@ -2,19 +2,20 @@ Welcome to the BlocBenchs wiki!
 
 ## Install
 
-1. Download Pharo 10
+1. Download Pharo 11
 
 2. Load the baseline with:
 
 ```smalltalk
-Metacello new
-	baseline: 'BlocBenchs';
-	repository: 'github://pharo-graphics/BlocBenchs/src';
-	load.
+[	Metacello new
+		baseline: 'BlocBenchs';
+		repository: 'github://pharo-graphics/BlocBenchs:dev-1.0/src';
+		onConflictUseIncoming;
+		ignoreImage;
+		load.
+]	on: MCMergeOrLoadWarning
+	do: [ :warning | warning load ]
 ```
-When loading warnings pop up, click on Proceed or Load.
-
-3. After load finished, open Iceberg and revert any change in "Bloc" and "pharo-beacon" projects (didn't invest time yet in achieving a clean install).
 
 
 ## Alternative Install
@@ -26,6 +27,8 @@ To use it:
 1. Clone this repository (this will be the `<repo_path>`)
 2. Create anywhere in your system a directory where the image will be build, and open a terminal there.
 3. Execute `<repo_path>/scripts/build.sh`
+4. Open image, open Iceberg, and revert any change in "pharo-beacon" project.
+
 
 ## Executable Entry-Points
 
