@@ -33,7 +33,5 @@ To use it:
 
 ## Executable Entry-Points
 
-- Check class comment of `PCBlocBenchmarker`
-- Evaluate `BlCanvasBenchmarkRunner class>>#exampleInspect`
-- See class-side examples of `BlCanvasBenchmarkRunner`
+See class comment of `PCBenchmarker`
 
