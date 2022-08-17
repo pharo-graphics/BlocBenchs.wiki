@@ -33,5 +33,6 @@ To use it:
 
 ## Executable Entry-Points
 
-See class comment of `PCBenchmarker`
-
+- Browse class comment of `PCBenchmarker`
+- Browse class side of `BlProfileRunner`
+- Run `BlMouseMoveBenchmark class>>#exampleRun`
