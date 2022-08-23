@@ -1,8 +1,12 @@
 Welcome to the BlocBenchs wiki!
 
+NEWS!!!
+Bloc v1.0.0 and Alexandrie v1.0.0 are released, and now we will start using 'master' branch of all repos and so abandon 'dev-1.0' (code already merged to master on each repo). 
+
+
 ## Install
 
-1. Download Pharo 11 (Bloc:dev-1.0 is incompatible with Pharo 10)
+1. Download Pharo 11 (Bloc requires changes merged after Pharo 10)
 
 2. Load the baseline with:
 
@@ -11,7 +15,7 @@ EpMonitor disableDuring: [
   Author useAuthor: 'Load' during: [
     [	Metacello new
         baseline: 'BlocBenchs';
-        repository: 'github://pharo-graphics/BlocBenchs:dev-1.0/src';
+        repository: 'github://pharo-graphics/BlocBenchs:master/src';
         onConflictUseIncoming;
         ignoreImage;
         load.
