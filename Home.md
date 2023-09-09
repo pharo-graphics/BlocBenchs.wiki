@@ -37,3 +37,4 @@ To use it:
 - Run examples at class-side of `BlProfileRunner`
 - Run `BlMouseMoveBenchmark class>>#exampleRun`
 - Run `PCMeanConfidenceIntervalPrinter class>>·example`
+- Browse `BlocBenchs-Alexandrie` benchmarks
