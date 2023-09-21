@@ -2,7 +2,7 @@ Welcome to the BlocBenchs wiki!
 
 ## Install
 
-1. Download Pharo 11 (Bloc requires changes merged after Pharo 10)
+1. Download Pharo 11 or 12
 
 2. Load the baseline with:
 
