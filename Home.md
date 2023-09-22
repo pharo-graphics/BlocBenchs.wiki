@@ -38,3 +38,35 @@ To use it:
 - Run `BlMouseMoveBenchmark class>>#exampleRun`
 - Run `PCMeanConfidenceIntervalPrinter class>>·example`
 - Run `AeBenchFigureGridRunner` in `BlocBenchs-Alexandrie`
+
+### Code snippets
+
+To benchmark FPS (frames per second) in a geometry at Bloc level:
+
+```smalltalk
+PCBenchmarkSuite new
+   addCase: PCRoundedRectanglesBenchCase new;
+   numberOfSeconds: 7;
+   addAlexandrieBenchmarker;
+   runInForkWithGUI
+```
+
+Where you can easily create a new case (to replace `PCRoundedRectanglesBenchCase`)
+See bench report in `Transcript`.
+
+For benchmarking other performance aspects (not specifically rendering):
+
+```smalltalk
+[ case := BlBoidsProfileCase new.
+case duration: 7 seconds.
+case hostClass: BlOSWindowSDL2Host.
+(BlProfileRunner newForCase: case)
+   enableFPS;
+   run;
+   openMeterReports;
+   yourself ] fork
+```
+
+This is the Boids demo, and you will get a Morphic window with the report of FPS.
+Also, you can replace `enableFPS` by `enableFFICounter` and get a ranking table of FFI calls per frame.
+You can also replace by `enableASProfiler` and get a profiler result.
