@@ -51,10 +51,10 @@ PCBenchmarkSuite new
    runInForkWithGUI
 ```
 
-Where you can easily create a new case (to replace `PCRoundedRectanglesBenchCase`)
+Where you can easily create a new case (to replace `PCRoundedRectanglesBenchCase`).
 See bench report in `Transcript`.
 
-For benchmarking other performance aspects (not specifically rendering):
+To benchmark multiple performance aspects:
 
 ```smalltalk
 [ case := BlBoidsProfileCase new.
@@ -63,10 +63,11 @@ case hostClass: BlOSWindowSDL2Host.
 (BlProfileRunner newForCase: case)
    enableFPS;
    run;
-   openMeterReports;
-   yourself ] fork
+   openMeterReports ] fork
 ```
 
 This is the Boids demo, and you will get a Morphic window with the report of FPS.
+
 Also, you can replace `enableFPS` by `enableFFICounter` and get a ranking table of FFI calls per frame.
+
 You can also replace by `enableASProfiler` and get a profiler result.
