@@ -31,7 +31,9 @@ To use it:
 3. Execute `<repo_path>/scripts/build.sh`
 
 
-## Executable Entry-Points
+## How to use
+
+You can find executable entry-points here:
 
 - Run examples at class-side of `PCBenchmarker`
 - Run examples at class-side of `BlProfileRunner`
@@ -41,7 +43,9 @@ To use it:
 
 ### Code snippets
 
-To benchmark FPS (frames per second) in a geometry at Bloc level:
+The following snippet serves to benchmark FPS (frames per second) of Bloc's rounded rectangle geometry.
+You can easily create a new case (to replace `PCRoundedRectanglesBenchCase`).
+See FPS report in `Transcript`.
 
 ```smalltalk
 PCBenchmarkSuite new
@@ -51,10 +55,8 @@ PCBenchmarkSuite new
    runInForkWithGUI
 ```
 
-Where you can easily create a new case (to replace `PCRoundedRectanglesBenchCase`).
-See bench report in `Transcript`.
 
-To benchmark multiple performance aspects:
+Variations of the following snippet serves to benchmark multiple performance aspects:
 
 ```smalltalk
 [ case := BlBoidsProfileCase new.
@@ -66,8 +68,7 @@ case hostClass: BlOSWindowSDL2Host.
    openMeterReports ] fork
 ```
 
-This is the Boids demo, and you will get a Morphic window with the report of FPS.
-
-Also, you can replace `enableFPS` by `enableFFICounter` and get a ranking table of FFI calls per frame.
-
-You can also replace by `enableASProfiler` and get a profiler result.
+This will execute the Boids demo for 7 seconds. You can replace `BlBoidsProfileCase` by your own.
+- Sending `enableFPS` makes you get a FPS report for each execution second.
+- Replace `enableFPS` by `enableFFICounter` to get a ranking of FFI calls per frame sorted by frequency.
+- Replace by `enableASProfiler` to get a profiler.
