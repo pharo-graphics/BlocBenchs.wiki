@@ -11,7 +11,7 @@ EpMonitor disableDuring: [
   Author useAuthor: 'Load' during: [
     [	Metacello new
         baseline: 'BlocBenchs';
-        repository: 'github://pharo-graphics/BlocBenchs:dev-1.0/src';
+        repository: 'github://pharo-graphics/BlocBenchs:master/src';
         onConflictUseIncoming;
         ignoreImage;
         load.
