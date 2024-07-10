@@ -2,7 +2,7 @@ Welcome to the BlocBenchs wiki!
 
 ## Install
 
-1. Download Pharo 11 or 12
+1. Download Pharo 11, 12 or 13
 
 2. Load the baseline with:
 
@@ -38,7 +38,6 @@ You can find executable entry-points here:
 - Run examples at class-side of `PCBenchmarker`
 - Run examples at class-side of `BlProfileRunner`
 - Run `BlMouseMoveBenchmark class>>#exampleRun`
-- Run `PCMeanConfidenceIntervalPrinter class>>·example`
 - Run `AeBenchFigureGridRunner` in `BlocBenchs-Alexandrie`
 
 ### Code snippets
