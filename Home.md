@@ -31,6 +31,26 @@ To use it:
 3. Execute `<repo_path>/scripts/build.sh`
 
 
+## Switch to dev branches
+
+This script can save you time, to switch to dev branch (assuming there are no conflicts)
+```smalltalk
+"Replace any matching repositories by shared clones"
+{
+	'alexandrie'.
+	'bloc'.
+	'album'.
+	'toplo'.
+	'spec-toplo'.
+} do: [ :repoName |
+	(IceRepository registry
+		select: [ :each | each name asLowercase = repoName ])
+		do:[ :each |
+			(each branchNamed: 'dev') checkout.
+			each fetch; pull ] ]
+	displayingProgress: [ :each | each ]
+```
+
 ## How to use
 
 You can find executable entry-points here:
