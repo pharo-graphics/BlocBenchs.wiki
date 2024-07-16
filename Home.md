@@ -59,6 +59,7 @@ You can find executable entry-points here:
 - Run examples at class-side of `BlProfileRunner`
 - Run `BlMouseMoveBenchmark class>>#exampleRun`
 - Run `AeBenchFigureGridRunner` in `BlocBenchs-Alexandrie`
+- Build and run [circle_bench.c](https://github.com/pharo-graphics/BlocBenchs/blob/master/c_benchs/circle_bench.c) to compare it with `AeBenchAthensCircleGrid`
 
 ### Code snippets
 
