@@ -7,16 +7,10 @@ Welcome to the BlocBenchs wiki!
 2. Load the baseline with:
 
 ```smalltalk
-EpMonitor disableDuring: [
-  Author useAuthor: 'Load' during: [
-    [	Metacello new
+Metacello new
         baseline: 'BlocBenchs';
         repository: 'github://pharo-graphics/BlocBenchs:master/src';
-        onConflictUseIncoming;
-        ignoreImage;
-        load.
-    ]	on: MCMergeOrLoadWarning
-      do: [ :warning | warning load ] ] ]
+        load
 ```
 
 
@@ -60,6 +54,7 @@ You can find executable entry-points here:
 - Run `BlMouseMoveBenchmark class>>#exampleRun`
 - Run `AeBenchFigureGridRunner` in `BlocBenchs-Alexandrie`
 - Build and run [circle_bench.c](https://github.com/pharo-graphics/BlocBenchs/blob/master/c_benchs/circle_bench.c) to compare it with `AeBenchAthensCircleGrid`
+- Evaluate `BlbSpaceTallyPrinter runToStdout`
 
 ### Code snippets
 
