@@ -13,8 +13,18 @@ Metacello new
         load
 ```
 
+## Lock dependencies
 
-## Alternative Install
+The following script may be convenient to prepare your image, before loading `BlocBenchs`, if you already have dependencies loaded with non-master branches.
+
+```smalltalk
+#('Spec-Toplo' Toplo Album Bloc Alexandrie) do: [ :each |
+	Metacello new
+		baseline: each;
+		lock ].
+```
+
+## Build bash script
 
 We have a build script that downloads Pharo and loads the project.
 It's prepared to work on MacOS, Linux and Windows (tested with the bash shell terminal that comes with git for Windows).
