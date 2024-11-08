@@ -65,6 +65,7 @@ You can find executable entry-points here:
 - Run `AeBenchFigureGridRunner` in `BlocBenchs-Alexandrie`
 - Build and run [circle_bench.c](https://github.com/pharo-graphics/BlocBenchs/blob/master/c_benchs/circle_bench.c) to compare it with `AeBenchAthensCircleGrid`
 - Evaluate `BlbSpaceTallyPrinter runToStdout`
+- Evaluate `AeBenchGradientRunner example` (and browse code to see different implementations to paint the shadow of a rectangle)
 
 ### Code snippets
 
