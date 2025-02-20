@@ -59,13 +59,13 @@ This script can save you time, to switch to dev branch (assuming there are no co
 
 You can find executable entry-points here:
 
-- Run examples at class-side of `PCBenchmarker`
-- Run examples at class-side of `BlProfileRunner`
-- Run `BlMouseMoveBenchmark class>>#exampleRun`
+- Run examples at class-side of `PCBenchmarker` (NOT WORKING)
+- Run examples at class-side of `BlProfileRunner` (NOT WORKING)
+- Run `BlMouseMoveBenchmark exampleRun` to stress mouse move events
 - Run `AeBenchFigureGridRunner` in `BlocBenchs-Alexandrie`
-- Build and run [circle_bench.c](https://github.com/pharo-graphics/BlocBenchs/blob/master/c_benchs/circle_bench.c) to compare it with `AeBenchAthensCircleGrid`
-- Evaluate `BlbSpaceTallyPrinter runToStdout`
-- Evaluate `AeBenchRectangleShadowRunner exampleRun` (and browse code to see different implementations to paint the shadow of a rectangle)
+- Build and run [circle_bench.c](https://github.com/pharo-graphics/BlocBenchs/blob/master/c_benchs/circle_bench.c) to compare it with `AeBenchFigureGridRunner`.  It shows a scenario where FFI is not a bottleneck: overhead is not significant compared to cairo's rasterization time
+- Evaluate `BlbSpaceTallyPrinter runToStdout` to stdout a ranking of memory consumption 
+- Evaluate `AeBenchBlurRectangleRunner benchAllVsGaussian` to compare different ways of emulating a Gaussian blur
 
 ### Code snippets
 
