@@ -37,9 +37,9 @@ To use it:
 
 ## Switch to dev branches
 
-This script can save you time, to switch to dev branch (assuming there are no conflicts)
+By convention, the baselines depend on other's master branch. But working on dev often requires switching to `dev` branches.
+This script is optimistic: it assumes there are no conflicts:
 ```smalltalk
-"Replace any matching repositories by shared clones"
 {
 	'alexandrie'.
 	'bloc'.
