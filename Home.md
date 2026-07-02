@@ -60,8 +60,9 @@ This script is optimistic: it assumes there are no conflicts:
 You can find executable entry-points here:
 
 - Inspect the result of a `run` of any class in the hierarchy of `BlBCase`, e.g. `BlBDashedBorderCirclesCase run inspect`
-- Run `BlMouseMoveBenchmark exampleRun` to stress mouse move events (read results on Transcript).
 - Evaluate `BlbSpaceTallyPrinter runToStdout` to stdout a ranking of memory consumption 
+- Run `BlMouseMoveBenchmark exampleRun` to stress mouse move events (read results on Transcript).
+- Run `BlFPSTracer exampleOfUse` to see basic animation statistics on Transcript.
 - Evaluate `AeBenchBlurRectangleRunner benchAllVsGaussian` to compare different ways of emulating a Gaussian blur
 - Run `AeBenchFigureGridRunner` in `BlocBenchs-Alexandrie`
 - Build and run [circle_bench.c](https://github.com/pharo-graphics/BlocBenchs/blob/master/c_benchs/circle_bench.c) to compare it with `AeBenchFigureGridRunner`.  It shows a scenario where FFI is not a bottleneck: overhead is not significant compared to cairo's rasterization time
